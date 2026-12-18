@@ -6,7 +6,7 @@ firmware **v1.03B03** — the latest publicly available firmware for this model,
 All issues were verified dynamically in an isolated re-hosted emulation environment (full firmware
 filesystem, real `httpd`/UPnP daemons) on 2026-10-16. All proof-of-concepts are non-destructive.
 
-> **Status:** CVE: Not assigned (identifiers requested). Repository published for coordinated disclosure.
+> **Status:** CVE: Not assigned (identifiers requested). Vendor notified 2026-10-16. Repository published for coordinated disclosure.
 
 ## Affected product
 
@@ -57,7 +57,7 @@ None of the three advisories here concerns UPnP, firmware update, or the `pigwid
 ## Disclosure timeline
 
 - 2026-10-16 — research completed, all issues dynamically verified
-- 2026-10-16 — vendor notification prepared (security@trendnet.com, support@trendnet.com)
+- 2026-10-16 — vendor notified (security@trendnet.com, support@trendnet.com)
 - CVE identifiers requested through VulDB — pending
 
 ## Repository notes

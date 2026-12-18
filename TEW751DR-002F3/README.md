@@ -1,6 +1,6 @@
 # TRENDnet TEW-751DR default empty administrative password allows unauthenticated admin login and full configuration read-out
 
-> **Status:** CVE: Not assigned (identifier requested). Vendor notification: pending. Repository published for coordinated disclosure.
+> **Status:** CVE: Not assigned (identifier requested). Vendor notified 2026-10-16. Repository published for coordinated disclosure.
 
 
 ## Summary
@@ -124,7 +124,7 @@ management is exposed to the Internet, the AV:N variant scores 9.8.)
 Discovered by Zimo-666 on 2026-10-16 via static firmware analysis
 (Ghidra decompilation of `cgibin`) and dynamic testing in a re-hosted
 emulation environment.
-Vendor notification: pending (security@trendnet.com, support@trendnet.com).
+Vendor notified: 2026-10-16 (security@trendnet.com, support@trendnet.com).
 
 ---
 

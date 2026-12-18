@@ -15,7 +15,7 @@ Description is plain text — the form disables markup, so paste the block verba
 | Product | `TEW-751DR` |
 | Version or Commit | `1.03B03` |
 | Request a CVE | ☑ checked |
-| Vendor contacted beforehand | ☑ **only after** the vendor e-mail has actually been sent |
+| Vendor contacted beforehand | ☑ checked — vendor notified 2026-10-16 (security@trendnet.com, support@trendnet.com) |
 
 > Version note: v1.03B03 is the latest and final firmware. If a newer build exists, use `through 1.03B03`.
 

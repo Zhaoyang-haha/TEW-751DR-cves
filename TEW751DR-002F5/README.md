@@ -1,6 +1,6 @@
 # TRENDnet TEW-751DR hedwig.cgi missing authentication and fatlady.php path traversal (local file inclusion)
 
-> **Status:** CVE: Not assigned (identifier requested). Vendor notification: pending. Repository published for coordinated disclosure.
+> **Status:** CVE: Not assigned (identifier requested). Vendor notified 2026-10-16. Repository published for coordinated disclosure.
 
 
 ## Summary
@@ -178,7 +178,7 @@ Discovered by Zimo-666 on 2026-10-16 via static firmware analysis
 testing in a re-hosted emulation environment (unauthenticated processing,
 three-way traversal oracle, write-boundary control experiments, end-to-end
 chained takeover with restore).
-Vendor notification: pending (security@trendnet.com, support@trendnet.com).
+Vendor notified: 2026-10-16 (security@trendnet.com, support@trendnet.com).
 
 ---
 
