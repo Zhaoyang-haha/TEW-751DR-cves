@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+	<RESULT>INVALIDPASSWD</RESULT>
+	<REASON></REASON>
+	<AUTHORIZED_GROUP>-1</AUTHORIZED_GROUP>
+	<PELOTA></PELOTA>
+</report>

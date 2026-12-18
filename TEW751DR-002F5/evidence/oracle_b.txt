@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hedwig>
+	<result>FAILED</result>
+	<node>/runtime/session/k2attk/postxml/module:1/device/time/timezone</node>
+	<message>Invalid timezone setting.</message>
+</hedwig>

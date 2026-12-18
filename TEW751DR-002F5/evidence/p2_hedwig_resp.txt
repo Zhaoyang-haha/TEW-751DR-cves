@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hedwig>
+	<result>OK</result>
+	<node></node>
+	<message></message>
+</hedwig>

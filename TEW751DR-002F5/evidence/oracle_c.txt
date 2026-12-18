@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<hedwig>
+	<result>FAILED</result>
+	<node></node>
+	<message>No implementation for /../../../phplib/fatlady/DEVICE.TIME</message>
+</hedwig>

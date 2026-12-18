@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<report>
+	<RESULT>SUCCESS</RESULT>
+	<REASON></REASON>
+	<AUTHORIZED_GROUP>0</AUTHORIZED_GROUP>
+	<PELOTA></PELOTA>
+</report>
